@@ -1,0 +1,14 @@
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\bin\Debug\net8.0\TaskManagementCore.deps.json
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\bin\Debug\net8.0\TaskManagementCore.runtimeconfig.json
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\bin\Debug\net8.0\TaskManagementCore.dll
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\bin\Debug\net8.0\TaskManagementCore.pdb
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.csproj.AssemblyReference.cache
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.AssemblyInfoInputs.cache
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.AssemblyInfo.cs
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.csproj.CoreCompileInputs.cache
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.dll
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\refint\TaskManagementCore.dll
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.pdb
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\TaskManagementCore.genruntimeconfig.cache
+C:\Users\suppo\source\repos\TaskManagementApi\TaskManagementCore\obj\Debug\net8.0\ref\TaskManagementCore.dll
