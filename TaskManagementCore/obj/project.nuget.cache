@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "3IxlXC5CROQ=",
+  "dgSpecHash": "0jX4G7ilaQc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementCore\\TaskManagementCore.csproj",
+  "projectFilePath": "C:\\Users\\suppo\\source\\repos\\Task_ManagementApi_Yahma_be\\TaskManagementCore\\TaskManagementCore.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\suppo\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\suppo\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\7.0.0\\microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",

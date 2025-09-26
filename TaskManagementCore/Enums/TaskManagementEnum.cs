@@ -21,16 +21,16 @@ namespace TaskManagementCore.Enums
         }
         public enum TasksStatus
         {
-            Pending,
-            InProgress,
-            Completed
+            Pending=0,
+            InProgress =1,
+            Completed=2
         }
 
         public enum TaskPriority
         {
-            Low,
-            Medium,
-            High
+            Low=0,
+            Medium=1,
+            High=2
         }
 
     

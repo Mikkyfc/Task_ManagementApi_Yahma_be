@@ -2894,11 +2894,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementCore\\TaskManagementCore.csproj",
+      "projectUniqueName": "C:\\Users\\suppo\\Source\\Repos\\Task_ManagementApi_Yahma_be\\TaskManagementCore\\TaskManagementCore.csproj",
       "projectName": "TaskManagementCore",
-      "projectPath": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementCore\\TaskManagementCore.csproj",
+      "projectPath": "C:\\Users\\suppo\\Source\\Repos\\Task_ManagementApi_Yahma_be\\TaskManagementCore\\TaskManagementCore.csproj",
       "packagesPath": "C:\\Users\\suppo\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementCore\\obj\\",
+      "outputPath": "C:\\Users\\suppo\\Source\\Repos\\Task_ManagementApi_Yahma_be\\TaskManagementCore\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

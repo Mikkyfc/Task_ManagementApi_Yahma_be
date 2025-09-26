@@ -2972,11 +2972,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementLogic\\TaskManagementLogic.csproj",
+      "projectUniqueName": "C:\\Users\\suppo\\source\\repos\\Task_ManagementApi_Yahma_be\\TaskManagementLogic\\TaskManagementLogic.csproj",
       "projectName": "TaskManagementLogic",
-      "projectPath": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementLogic\\TaskManagementLogic.csproj",
+      "projectPath": "C:\\Users\\suppo\\source\\repos\\Task_ManagementApi_Yahma_be\\TaskManagementLogic\\TaskManagementLogic.csproj",
       "packagesPath": "C:\\Users\\suppo\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementLogic\\obj\\",
+      "outputPath": "C:\\Users\\suppo\\source\\repos\\Task_ManagementApi_Yahma_be\\TaskManagementLogic\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2998,8 +2998,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementCore\\TaskManagementCore.csproj": {
-              "projectPath": "C:\\Users\\suppo\\source\\repos\\TaskManagementApi\\TaskManagementCore\\TaskManagementCore.csproj"
+            "C:\\Users\\suppo\\source\\repos\\Task_ManagementApi_Yahma_be\\TaskManagementCore\\TaskManagementCore.csproj": {
+              "projectPath": "C:\\Users\\suppo\\source\\repos\\Task_ManagementApi_Yahma_be\\TaskManagementCore\\TaskManagementCore.csproj"
             }
           }
         }
